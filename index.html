@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional contact page for Krishna Kumar, AI/ML engineering graduate and IT professional.">
+<title>Krishna Kumar | AI/ML & IT Professional</title>
+
+<style>
+:root {
+  --bg: #101923;
+  --panel: #172735;
+  --cyan: #55d6dc;
+  --orange: #f18a4a;
+  --text: #f8fafc;
+  --muted: #cbd5e1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+header {
+  padding: 22px 8%;
+  border-bottom: 1px solid #263746;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 800;
+  color: var(--cyan);
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin-left: 22px;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 8%;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.tag {
+  color: var(--cyan);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.08;
+  margin-bottom: 18px;
+}
+
+h1 span {
+  color: var(--orange);
+}
+
+.role {
+  font-size: 18px;
+  color: var(--cyan);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.intro {
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 28px;
+}
+
+.details p {
+  padding: 15px 0;
+  border-bottom: 1px solid #334155;
+  color: #e2e8f0;
+  line-height: 1.5;
+}
+
+.details strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.details a {
+  color: var(--orange);
+  text-decoration: none;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--cyan);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 15px 45px #0003;
+}
+
+.card h2 {
+  margin-bottom: 8px;
+}
+
+.card .hint {
+  font-size: 13px;
+  color: #9fb0bf;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+label {
+  display: block;
+  margin: 15px 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border-radius: 9px;
+  border: 1px solid #64748b;
+  background: var(--bg);
+  color: white;
+  font: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--cyan);
+  border-color: var(--cyan);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: 0;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ffc36b, #ef713d);
+  color: #18212a;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.06);
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #94a3b8;
+  border-top: 1px solid #263746;
+  font-size: 13px;
+}
+
+@media(max-width:760px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  nav {
+    display: none;
+  }
+
+  main {
+    padding: 42px 5%;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .card {
+    padding: 21px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KRISHNA KUMAR</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="layout">
+
+    <section>
+      <div class="tag">GET IN TOUCH</div>
+
+      <h1>
+        LET'S CONNECT &amp;
+        <span>BUILD WHAT'S NEXT.</span>
+      </h1>
+
+      <div class="role">
+        AI/ML Engineering Graduate | IT Professional
+      </div>
+
+      <p class="intro">
+        Welcome! I have an academic background in Artificial
+        Intelligence and Machine Learning and currently work
+        in the IT industry. Feel free to get in touch for
+        professional conversations, opportunities, or collaboration.
+      </p>
+
+      <div class="details">
+        <p>
+          <strong>✉ Email</strong>
+          <a href="mailto:krishnakrmp@gmail.com">
+            krishnakrmp@gmail.com
+          </a>
+        </p>
+
+        <p>
+          <strong>⌖ Location</strong>
+          Bengaluru, Karnataka, India
+        </p>
+
+        <p>
+          <strong>⌘ Professional Focus</strong>
+          Artificial Intelligence • Machine Learning •
+          Information Technology
+        </p>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>➤ Send a Message</h2>
+
+      <p class="hint">
+        Fill in the details below. Your email application
+        will open with the message prepared.
+      </p>
+
+      <form id="contactForm">
+
+        <label for="name">Your Name *</label>
+        <input id="name" name="name" required
+               placeholder="Enter your name">
+
+        <label for="email">Your Email *</label>
+        <input id="email" name="email" type="email" required
+               placeholder="Enter your email address">
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option>General enquiry</option>
+          <option>Professional opportunity</option>
+          <option>AI/ML discussion</option>
+          <option>Collaboration</option>
+          <option>Other</option>
+        </select>
+
+        <label for="message">Your Message *</label>
+        <textarea id="message" name="message" required
+                  placeholder="Write your message here..."></textarea>
+
+        <button type="submit">➤ Send Message</button>
+
+      </form>
+
+      <p class="hint" style="margin:12px 0 0">
+        This form uses your device's email application.
+        It does not store messages or send them automatically.
+      </p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  Made with ❤️ for Krishna Kumar
+</footer>
+
+<script>
+const recipient = "krishnakrmp@gmail.com";
+
+document.getElementById("contactForm").addEventListener(
+  "submit",
+  function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value;
+    const message = document.getElementById("message").value.trim();
+
+    const body =
+      `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+
+    window.location.href =
+      `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
+);
+</script>
+
+</body>
+</html>
